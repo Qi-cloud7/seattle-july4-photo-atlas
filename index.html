@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greater Seattle July 4 Photo Atlas</title>
+    <link rel="stylesheet" href="./styles.css?v=july4-photo-1" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="Page sections">
+        <a href="#routes">Routes</a>
+        <a href="#locations">Locations</a>
+        <a href="#compression">300mm</a>
+        <a href="#food">Food</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="date-line">Today: Saturday, July 4, 2026 | From Redmond | Up to 7 hours</p>
+          <h1>Light Day, Long Lens</h1>
+          <p>
+            A low-stress Greater Seattle photo atlas for the rented Canon RF 100-300mm f/2.8L:
+            Eastside wildlife, lake layers, sailboats, and a visibility-dependent Rainier compression play.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#routes">Pick a Route</a>
+            <a class="button" href="#compression">Use 300mm Well</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="./assets/kerry-rainier.jpg" alt="Seattle skyline with Mount Rainier in the background from Kerry Park" />
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="brief band">
+        <article>
+          <strong>Best default</strong>
+          <p>Stay Eastside: Bellevue Botanical Garden, Juanita Bay, Kirkland waterfront. Lowest fatigue, best chance of keepers.</p>
+        </article>
+        <article>
+          <strong>Mountain rule</strong>
+          <p>If Rainier is not clearly visible from Redmond/Bellevue, do not chase it. Shoot birds, boats, reeds, flowers, and lake texture.</p>
+        </article>
+        <article>
+          <strong>July 4 traffic</strong>
+          <p>Downtown Seattle viewpoints can become parking-and-crowd problems. Treat Kerry Park as optional, not the main plan.</p>
+        </article>
+      </section>
+
+      <section id="routes" class="section">
+        <div class="section-heading">
+          <span>Route selector</span>
+          <h2>Choose by energy, not ambition</h2>
+          <p>
+            Each route stays under the 7-hour cap including driving. Times are planning estimates,
+            not guaranteed holiday traffic predictions.
+          </p>
+        </div>
+        <div class="toolbar" role="group" aria-label="Route selector">
+          <button class="route-filter active" type="button" data-route="eastside">Balanced Eastside</button>
+          <button class="route-filter" type="button" data-route="rainier">Rainier Compression</button>
+          <button class="route-filter" type="button" data-route="skyline">Seattle Skyline</button>
+        </div>
+        <div class="route-layout">
+          <div id="routePanel" class="route-panel" aria-live="polite"></div>
+          <aside id="routeNotes" class="route-notes" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <section id="locations" class="section band">
+        <div class="section-heading">
+          <span>Location atlas</span>
+          <h2>What each stop is actually good for</h2>
+          <p>Use this as a menu. You do not need all of them today.</p>
+        </div>
+        <div id="locationGrid" class="location-grid"></div>
+      </section>
+
+      <section id="compression" class="section">
+        <div class="section-heading">
+          <span>RF 100-300mm f/2.8L field notes</span>
+          <h2>Compression is the point of the rental</h2>
+        </div>
+        <div class="compression-layout">
+          <div class="diagram" aria-label="Telephoto compression diagram">
+            <div class="camera">R5<br />300mm</div>
+            <div class="near">sailboats<br />reeds<br />people</div>
+            <div class="mid">lake<br />haze<br />skyline</div>
+            <div class="far">Rainier<br />Cascades<br />sunset</div>
+          </div>
+          <div class="shot-grid">
+            <article>
+              <h3>Mountain stack</h3>
+              <p>Put a recognizable foreground in front of Rainier: masts, lake piers, shoreline trees, downtown towers, or a person on a dock. At 300mm, the mountain gets visual weight instead of being a tiny postcard bump.</p>
+            </article>
+            <article>
+              <h3>Wildlife isolation</h3>
+              <p>For herons, ducks, turtles, and songbirds, start around 1/1000 sec, f/2.8-f/4, Animal AF if you trust it, and short bursts. Wait for clean backgrounds before pressing.</p>
+            </article>
+            <article>
+              <h3>Heat shimmer warning</h3>
+              <p>Long water and skyline shots can shimmer in afternoon sun. If distant edges look mushy, shoot closer subjects or wait for later, cooler light.</p>
+            </article>
+            <article>
+              <h3>Video prompts</h3>
+              <p>Slow pan across sailboat masts, 10 seconds of bird behavior, rack from reeds to lake texture, compressed ferry/boat movement, and a locked-off skyline/Rainier clip if the mountain is out.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="food" class="section band">
+        <div class="section-heading">
+          <span>Easy food stops</span>
+          <h2>Keep it casual and nearby</h2>
+          <p>No premium dining mission today. These are practical refuel points around the routes.</p>
+        </div>
+        <div class="food-grid">
+          <article><span>Kirkland</span><h3>DERU Market</h3><p>Good casual lunch/dinner if you want quality food without turning the day into a restaurant project. Often busy.</p><strong>$20-35/person</strong></article>
+          <article><span>Kirkland</span><h3>Isarn Thai Soul Kitchen</h3><p>Convenient if ending at Marina Park and you want a real meal. Nice choice after golden-hour shooting.</p><strong>$25-45/person</strong></article>
+          <article><span>Renton / Coulon</span><h3>Ivar's Seafood Bar or Kidd Valley</h3><p>Simple, directly near Gene Coulon. Best when you want lakefront efficiency more than culinary discovery.</p><strong>$15-30/person</strong></article>
+          <article><span>Bellevue</span><h3>Old Bellevue / Main Street</h3><p>Use after Meydenbauer or Bellevue Botanical if you need flexible options before heading home.</p><strong>$20-40/person</strong></article>
+        </div>
+      </section>
+
+      <section id="checklist" class="section">
+        <div class="section-heading">
+          <span>Before leaving</span>
+          <h2>Small decisions that save the day</h2>
+        </div>
+        <div class="checklist">
+          <label><input type="checkbox" checked /> Battery 1 full, Battery 2 full, high-speed card formatted</label>
+          <label><input type="checkbox" checked /> Lens hood on; microfiber cloth packed for lake spray/pollen</label>
+          <label><input type="checkbox" /> Check if Rainier is visible before choosing the mountain route</label>
+          <label><input type="checkbox" /> Bring water; July 4 crowds make simple stops slower</label>
+          <label><input type="checkbox" /> Use live Google Maps before every leg, especially after 5 PM</label>
+          <label><input type="checkbox" /> If tired, stop after Juanita Bay and Kirkland. Keep the good mood.</label>
+        </div>
+      </section>
+
+      <section id="sources" class="section sources band">
+        <div class="section-heading">
+          <span>Sources and live checks</span>
+          <h2>Use these before starting the car</h2>
+        </div>
+        <div class="source-list">
+          <a href="https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Juanita-Bay-Park" target="_blank" rel="noreferrer">Juanita Bay official page</a>
+          <a href="https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/meydenbauer-bay-park" target="_blank" rel="noreferrer">Meydenbauer Bay official page</a>
+          <a href="https://www.rentonwa.gov/city_hall/parks_and_recreation/parks_and_trails/find_a_park_or_trail/gene_coulon_memorial_beach_park" target="_blank" rel="noreferrer">Gene Coulon official page</a>
+          <a href="https://mtsgreenway.org/location/snoqualmie-point-park/" target="_blank" rel="noreferrer">Snoqualmie Point Park</a>
+          <a href="https://www.seattlejapanesegarden.org/location-and-hours" target="_blank" rel="noreferrer">Seattle Japanese Garden closure</a>
+          <a href="https://forecast.weather.gov/MapClick.php?lat=47.6769&lon=-122.2060" target="_blank" rel="noreferrer">NWS Redmond weather</a>
+          <a href="https://wsdot.com/travel/real-time/map/" target="_blank" rel="noreferrer">WSDOT traffic map</a>
+          <a href="https://www.google.com/maps/dir/Redmond,+WA/Bellevue+Botanical+Garden/Juanita+Bay+Park/Kirkland+Marina+Park/Redmond,+WA" target="_blank" rel="noreferrer">Open balanced route</a>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js?v=july4-photo-1"></script>
+  </body>
+</html>
